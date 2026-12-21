@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+settings.json
+settings.tmp
+*.key
+*.crt
+.env
+test-host/
+playwright-report/
+test-results/

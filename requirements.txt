@@ -1,0 +1,4 @@
+# Optional integrations — core runs without packages.
+obsws-python>=1.7,<2
+pygame>=2.6,<3
+pycaw>=20240210; sys_platform == "win32"
